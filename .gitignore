@@ -42,3 +42,4 @@ yarn-error.log*
 /work/
 *.tsbuildinfo
 /.openai/
+next-env.d.ts
